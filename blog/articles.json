@@ -313,5 +313,14 @@
     "readingTime": 5,
     "category": "Bastidores e método Azuz",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "fidelizacao-de-clientes",
+    "title": "Fidelização de clientes: como manter quem já compra de você",
+    "description": "Fidelização de clientes custa menos que atrair novos e sustenta o faturamento no longo prazo. Veja os sinais de alerta e como estruturar isso em 5 passos.",
+    "publishedAt": "2026-11-26",
+    "readingTime": 5,
+    "category": "Marketing e publicidade em geral",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
