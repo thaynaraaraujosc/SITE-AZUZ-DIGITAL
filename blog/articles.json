@@ -322,5 +322,14 @@
     "readingTime": 5,
     "category": "Marketing e publicidade em geral",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "velocidade-de-carregamento-do-site",
+    "title": "Velocidade de carregamento do site: o que ela custa ao negócio",
+    "description": "A velocidade de carregamento do site afeta posição no Google, conversão e percepção de autoridade da marca. Veja como diagnosticar e corrigir em 5 passos.",
+    "publishedAt": "2026-11-30",
+    "readingTime": 5,
+    "category": "Tecnologia aplicada a negócios",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
