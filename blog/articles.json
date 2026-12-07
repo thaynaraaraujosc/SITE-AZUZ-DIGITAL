@@ -340,5 +340,14 @@
     "readingTime": 5,
     "category": "Posicionamento e branding para profissionais/empresas",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "automacao-de-marketing-com-ia",
+    "title": "Automação de marketing com IA: por onde começar",
+    "description": "Automação de marketing com IA qualifica e nutre leads sem perder o controle da operação. Veja os sinais de alerta e o passo a passo para estruturar em 5 etapas.",
+    "publishedAt": "2026-12-07",
+    "readingTime": 5,
+    "category": "Inteligência artificial aplicada a marketing e negócios",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
