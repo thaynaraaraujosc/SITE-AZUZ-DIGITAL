@@ -358,5 +358,14 @@
     "readingTime": 5,
     "category": "Bastidores e método Azuz",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "estrategia-de-redes-sociais",
+    "title": "Estratégia de redes sociais: o que fazer antes de postar",
+    "description": "Estratégia de redes sociais sem planejamento gera post bonito sem retorno. Veja os sinais de alerta e os passos para estruturar a sua do jeito certo.",
+    "publishedAt": "2026-12-14",
+    "readingTime": 5,
+    "category": "Marketing e publicidade em geral",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
