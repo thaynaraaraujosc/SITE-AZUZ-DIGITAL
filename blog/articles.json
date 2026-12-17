@@ -367,5 +367,14 @@
     "readingTime": 5,
     "category": "Marketing e publicidade em geral",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "seguranca-de-site-institucional",
+    "title": "Segurança de site institucional: como proteger o site da empresa",
+    "description": "Segurança de site institucional evita queda no Google, perda de dados e dano à reputação da marca. Veja os riscos mais comuns e como se proteger em 5 passos.",
+    "publishedAt": "2026-12-17",
+    "readingTime": 5,
+    "category": "Tecnologia aplicada a negócios",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
