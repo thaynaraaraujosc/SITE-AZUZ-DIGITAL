@@ -376,5 +376,14 @@
     "readingTime": 5,
     "category": "Tecnologia aplicada a negócios",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "marketing-para-arquitetos",
+    "title": "Marketing para arquitetos: autoridade dentro do CAU",
+    "description": "Marketing para arquitetos exige equilíbrio entre autoridade técnica e as normas de publicidade do CAU. Veja como estruturar sem infringir o código de ética.",
+    "publishedAt": "2026-12-21",
+    "readingTime": 5,
+    "category": "Posicionamento e branding para profissionais/empresas",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
