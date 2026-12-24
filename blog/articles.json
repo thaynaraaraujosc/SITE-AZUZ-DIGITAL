@@ -385,5 +385,14 @@
     "readingTime": 5,
     "category": "Posicionamento e branding para profissionais/empresas",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "agentes-de-ia-para-empresas",
+    "title": "Agentes de IA para empresas: o que são e quando aplicar",
+    "description": "Agentes de IA para empresas automatizam tarefas com autonomia, não só respondem mensagens. Veja o que são, onde ajudam e os riscos de aplicar sem estratégia.",
+    "publishedAt": "2026-12-24",
+    "readingTime": 5,
+    "category": "Inteligência artificial aplicada a marketing e negócios",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
