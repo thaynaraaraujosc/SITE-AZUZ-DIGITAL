@@ -394,5 +394,14 @@
     "readingTime": 5,
     "category": "Inteligência artificial aplicada a marketing e negócios",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "como-escolher-agencia-de-marketing",
+    "title": "Como escolher uma agência de marketing sem perder dinheiro",
+    "description": "Escolher a agência de marketing certa evita contrato sem retorno e meses perdidos. Veja os critérios reais para avaliar antes de fechar contrato.",
+    "publishedAt": "2026-12-28",
+    "readingTime": 5,
+    "category": "Bastidores e método Azuz",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
