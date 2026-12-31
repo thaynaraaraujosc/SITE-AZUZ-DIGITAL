@@ -403,5 +403,14 @@
     "readingTime": 5,
     "category": "Bastidores e método Azuz",
     "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
+  },
+  {
+    "slug": "planejamento-de-marketing-anual",
+    "title": "Planejamento de marketing anual: como montar antes do ano começar",
+    "description": "Planejamento de marketing anual evita campanha de última hora e orçamento decidido no susto. Veja como estruturar o calendário do ano em 5 passos.",
+    "publishedAt": "2026-12-31",
+    "readingTime": 5,
+    "category": "Marketing e publicidade em geral",
+    "author": { "name": "Thaynara Araujo", "role": "CEO e Estrategista de Marca" }
   }
 ]
